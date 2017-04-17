@@ -17,7 +17,7 @@ Compatibility
 1. SDK Compatibility
 ===
 
-2. Compatibility
+2.  Compatibility
 ***
 
 # SDK Compatibility
